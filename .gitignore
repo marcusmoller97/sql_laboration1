@@ -1,0 +1,41 @@
+# ===================================
+# IntelliJ IDEA / JetBrains
+# ===================================
+.idea/
+*.iml
+*.iws
+*.ipr
+
+# IntelliJ temporary files
+/shelf/
+/workspace.xml
+/httpRequests/
+/dataSources/
+/dataSources.local.xml
+
+# ===================================
+# macOS system files
+# ===================================
+.DS_Store
+
+# ===================================
+# Node / JS (om du jobbar med web delar)
+# ===================================
+node_modules/
+dist/
+build/
+logs/
+
+# ===================================
+# SQL / Database temporary files
+# ===================================
+*.sql-journal
+*.db
+*.sqlite
+
+# ===================================
+# OS / Editor trash
+# ===================================
+Thumbs.db
+*.swp
+*.swo
