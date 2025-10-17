@@ -103,8 +103,7 @@ FROM author a
          LEFT JOIN inventory i ON i.isbn = b.isbn
 GROUP BY a.id;
 
-SELECT *
-FROM total_author_book_value;
+-- SELECT * FROM total_author_book_value;
 
 CREATE USER IF NOT EXISTS 'bookstore_dev'@'localhost' IDENTIFIED BY 'dev123';
 CREATE USER IF NOT EXISTS 'bookstore_web'@'localhost' IDENTIFIED  BY 'web123';
